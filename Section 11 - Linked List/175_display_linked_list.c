@@ -31,14 +31,7 @@ void Display(struct Node *p)
         p = p->next;
     }
 }
-void RDisplay(struct Node *p)
-{
-    if (p != NULL)
-    {
-        RDisplay(p->next);
-        printf("%d ", p->data);
-    }
-}
+
 int main()
 {
     struct Node *temp;
