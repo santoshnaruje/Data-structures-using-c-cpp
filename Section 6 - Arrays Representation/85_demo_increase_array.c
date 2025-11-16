@@ -24,6 +24,9 @@ int main()
     {
         printf("%d \n", p[i]);
     }
+
+    // These causes segmantation fault when you try to retrieve the element from
+    //q when it does have any memory
     // for (i = 0; i < 5; i++)
     // {
     //     printf("%d \n", q[i]);
