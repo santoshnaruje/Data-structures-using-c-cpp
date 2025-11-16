@@ -1,0 +1,105 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+
+# Compiled object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Compiled shared libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled static libraries
+*.a
+*.lib
+
+# Build directories
+build/
+Build/
+BUILD/
+out/
+bin/
+obj/
+
+# IDE - IntelliJ IDEA / CLion
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE - Visual Studio Code
+.vscode/
+*.code-workspace
+
+# IDE - Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDE - Eclipse
+.project
+.classpath
+.cproject
+.settings/
+
+# IDE - NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Core dumps
+core
+core.*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Log files
+*.log
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Compiled binaries (Linux/Unix executables without extension)
+# Note: This might be too aggressive, so we'll be selective
+# Uncomment if you want to ignore all files without extensions in code directories
+# [^/]*$
+
+# Keep source files, PDFs, and documentation
+!*.c
+!*.cpp
+!*.h
+!*.hpp
+!*.pdf
+!*.md
+!*.txt
+
