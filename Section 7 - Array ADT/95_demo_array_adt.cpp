@@ -5,7 +5,7 @@ using namespace std;
 
 struct Array
 {
-    // int *A;
+    //int *A;
     int A[20];
     int size;
     int length;
